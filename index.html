@@ -382,7 +382,7 @@ html:not(.motion-on) *{transition:none!important;animation:none!important}
   <div class="hero-title">
     <h1 aria-label="Malnad Trail"><span class="word" aria-hidden="true">Malnad</span><span class="word w2" aria-hidden="true">Trail</span></h1>
     <p class="hero-kn" lang="kn">ಚಿಕ್ಕಮಗಳೂರು</p>
-    <p class="hero-line">Twelve of us, one Tempo Traveller, two days in the coffee hills.</p>
+    <p class="hero-line">One Tempo Traveller, two days in the coffee hills.</p>
   </div>
   <div class="hero-foot">
     <p class="countdown" id="countdown"></p>
@@ -407,8 +407,8 @@ html:not(.motion-on) *{transition:none!important;animation:none!important}
       <button type="button" class="btn line" id="completeNext"><svg class="icon"><use href="#i-check"/></svg>Mark done</button>
     </div>
     <div class="trip-progress">
-      <div class="tp-head"><span id="progressText"></span><span id="kmLeft">396 km round trip, approx.</span></div>
-      <div class="tp-road" id="progress" role="progressbar" aria-label="Trip progress" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><span class="tp-fill" id="progressFill"></span><span class="tp-dots" id="tpDots"></span><span class="tp-van" id="tpVan" aria-hidden="true"></span></div>
+      <div class="tp-head"><span id="progressText"></span><span id="kmLeft">430 km round trip, approx.</span></div>
+      <div class="tp-road" id="progress" role="progressbar" aria-label="Trip progress" aria-valuemin="0" aria-valuemax="11" aria-valuenow="0"><span class="tp-fill" id="progressFill"></span><span class="tp-dots" id="tpDots"></span><span class="tp-van" id="tpVan" aria-hidden="true"></span></div>
     </div>
   </div>
 </section>
@@ -440,8 +440,8 @@ html:not(.motion-on) *{transition:none!important;animation:none!important}
       <header class="day-head">
         <div class="day-art a1" data-reveal><span data-drift></span></div>
         <h3>Into the hills</h3>
-        <p>Day 1, Perdur to the resort. 173 km, about 4&nbsp;h&nbsp;35&nbsp;m of driving*</p>
-        <a class="textlink" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Perdur%2C+Udupi%2C+Karnataka&destination=13.250376%2C75.670311&waypoints=Agumbe%2C+Karnataka%7CSringeri%2C+Karnataka%7CHirekolale+Lake&travelmode=driving">Open the full day 1 route</a>
+        <p>Day 1, Perdur to the resort. about 205 km, about 5&nbsp;h&nbsp;30&nbsp;m of driving*</p>
+        <a class="textlink" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=Perdur%2C+Udupi%2C+Karnataka&destination=13.250376%2C75.670311&waypoints=Agumbe%2C+Karnataka%7CSirimane+Falls%2C+Kigga%7CSringeri%2C+Karnataka%7CHirekolale+Lake&travelmode=driving">Open the full day 1 route</a>
       </header>
       <ol class="stops" id="stops1"></ol>
     </div>
@@ -469,7 +469,7 @@ html:not(.motion-on) *{transition:none!important;animation:none!important}
         <div class="day-art a2" data-reveal><span data-drift></span></div>
         <h3>Above the clouds</h3>
         <p>Day 2, the peaks and then home. 223 km, about 6&nbsp;h&nbsp;35&nbsp;m of driving*</p>
-        <a class="textlink" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=13.250376%2C75.670311&destination=Perdur%2C+Udupi%2C+Karnataka&waypoints=Mullayanagiri+Peak%7CBaba+Budangiri&travelmode=driving">Open the full day 2 route</a>
+        <a class="textlink" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=13.250376%2C75.670311&destination=Perdur%2C+Udupi%2C+Karnataka&waypoints=Mullayanagiri+Peak%7CJhari+Falls%2C+Chikkamagaluru%7CBaba+Budangiri&travelmode=driving">Open the full day 2 route</a>
         <aside class="hill-note" id="hillNote"></aside>
       </header>
       <ol class="stops" id="stops2"></ol>
@@ -594,14 +594,15 @@ html:not(.motion-on) *{transition:none!important;animation:none!important}
 const stops=[
 {d:1,t:'09:00',n:'Perdur',kn:'ಪೆರ್ಡೂರು',q:'Perdur Udupi Karnataka',p:[13.38454,74.90329],s:'Meet at home, load luggage and leave together at 9 AM.',type:'Departure',photo:0},
 {d:1,t:'10:00',n:'Agumbe viewpoint',kn:'ಆಗುಂಬೆ',q:'Agumbe Sunset Point Karnataka',p:[13.4965,75.08059],s:'Photos and tea break. Leave by 10:30 AM.',type:'Scenic stop',photo:1},
-{d:1,t:'11:30',n:'Sringeri temple',kn:'ಶೃಂಗೇರಿ',q:'Sringeri Sharadamba Temple',p:[13.416,75.251],s:'Temple visit and lunch at 12:30 PM. Depart around 1:30 PM.',type:'Temple and lunch',photo:2},
-{d:1,t:'16:15',n:'Hirekolale Lake',kn:'ಹಿರೇಕೊಳಲೆ ಕೆರೆ',q:'Hirekolale Lake Chikkamagaluru',p:[13.35876068,75.70970357],s:'Lakeside walk and group photos. Leave at 5 PM.',type:'Nature',photo:3},
+{d:1,t:'12:00',n:'Sirimane Falls',kn:'ಸಿರಿಮನೆ ಜಲಪಾತ',q:'Sirimane Falls Kigga Sringeri Karnataka',p:[13.43,75.17],s:'Through Sringeri to Kigga, about 16 km past town. A short walk down steps to the falls, with a place to get wet, so bring a change of clothes. Leave by 12:45 PM, lunch in Sringeri town around 1:15 PM, and depart by 2 PM.',type:'Waterfall and lunch',photo:3},
+{d:1,t:'16:45',n:'Hirekolale Lake',kn:'ಹಿರೇಕೊಳಲೆ ಕೆರೆ',q:'Hirekolale Lake Chikkamagaluru',p:[13.35876068,75.70970357],s:'Lakeside walk and group photos. Leave by 5:15 PM.',type:'Nature',photo:3},
 {d:1,t:'18:00',n:'SA Resort & Cottages',kn:'ರೆಸಾರ್ಟ್',q:'13.250376,75.670311',p:[13.250376,75.670311],s:'Check in, games at 6:30 PM, campfire and BBQ at 8 PM if permitted, dinner at 9:30 PM.',type:'Overnight stay',photo:4},
 {d:2,t:'09:00',n:'Resort checkout',kn:'ರೆಸಾರ್ಟ್',q:'13.250376,75.670311',p:[13.250376,75.670311],s:'Breakfast at 8 AM. Pack bags and leave by 9 AM.',type:'Departure',photo:4},
 {d:2,t:'10:30',n:'Mullayanagiri',kn:'ಮುಳ್ಳಯ್ಯನಗಿರಿ',q:'Mullayanagiri Peak Karnataka',p:[13.390,75.721],s:'Mountain views and group photos. Check road access and local transport.',type:'Mountain peak',photo:5},
-{d:2,t:'12:30',n:'Baba Budangiri',kn:'ಬಾಬಾ ಬುಡನ್\u200cಗಿರಿ',q:'Baba Budangiri Karnataka',p:[13.428,75.755],s:'Explore the hills. Lunch around 2 PM.',type:'Mountain range',photo:5},
-{d:2,t:'15:00',n:'Start return journey',kn:'ಮನೆಗೆ ಮರಳಿ',q:'Perdur Karnataka',s:'Head back to Perdur; tea and snacks around 5:30 PM.',type:'Return journey',photo:0},
-{d:2,t:'21:00',n:'Perdur',kn:'ಪೆರ್ಡೂರು',q:'Perdur Udupi Karnataka',p:[13.38454,74.90329],s:'Estimated arrival between 8:30 PM and 9:30 PM.',type:'Home',photo:0}
+{d:2,t:'12:00',n:'Jhari Falls',kn:'ಝರಿ ಜಲಪಾತ',q:'Jhari Falls Chikkamagaluru Karnataka',p:[13.412,75.738],s:'Park the Tempo Traveller at the jeep point near Attigundi; only local 4x4 jeeps go down to the falls. Allow about 1.5 hours, agree the jeep fare before you leave, and head back up by 1:30 PM.',type:'Waterfall, by jeep',photo:5},
+{d:2,t:'13:45',n:'Baba Budangiri',kn:'ಬಾಬಾ ಬುಡನ್\u200cಗಿರಿ',q:'Baba Budangiri Karnataka',p:[13.428,75.755],s:'Explore the hills. Lunch around 2:45 PM.',type:'Mountain range',photo:5},
+{d:2,t:'15:45',n:'Start return journey',kn:'ಮನೆಗೆ ಮರಳಿ',q:'Perdur Karnataka',s:'Head back to Perdur; tea and snacks around 6:15 PM.',type:'Return journey',photo:0},
+{d:2,t:'21:45',n:'Perdur',kn:'ಪೆರ್ಡೂರು',q:'Perdur Udupi Karnataka',p:[13.38454,74.90329],s:'Estimated arrival between 9:15 PM and 10:15 PM.',type:'Home',photo:0}
 ];
 const $=id=>document.getElementById(id);
 const all=(s,r=document)=>Array.from(r.querySelectorAll(s));
@@ -680,7 +681,7 @@ function renderLive(){
  $('upPhoto').setAttribute('aria-label',s?'Open details for '+s.n:'Trip complete');
  $('dockPhoto').className='ph p'+(s?s.photo:0);
  $('dockName').textContent=s?s.n:'Welcome home';
- $('dockMeta').textContent=!s?'All 10 stops done':pos&&s.p?km(pos,s.p).toFixed(1)+' km straight-line, due '+clock(s.t):'Next, day '+s.d+' at '+clock(s.t);
+ $('dockMeta').textContent=!s?'All '+stops.length+' stops done':pos&&s.p?km(pos,s.p).toFixed(1)+' km straight-line, due '+clock(s.t):'Next, day '+s.d+' at '+clock(s.t);
  const frac=done/stops.length*100;
  $('progress').setAttribute('aria-valuenow',done);$('progress').setAttribute('aria-valuetext',done+' of '+stops.length+' stops complete');
  $('progressFill').style.width=frac+'%';$('tpVan').style.left=frac+'%';
@@ -714,7 +715,7 @@ function drawMap(){
   svgEl('path',{d:route,fill:'none',stroke:'#fbfcf8','stroke-width':10,'stroke-linecap':'round'},svg);
   svgEl('path',{d:route,fill:'none',stroke:'#4a6650','stroke-width':2.5,'stroke-dasharray':'2 7','stroke-linecap':'round'},svg);
   const groups=new Map();mapped.forEach(o=>{const k=o.s.p.join();if(!groups.has(k))groups.set(k,[]);groups.get(k).push(o.i)});
-  const names={0:['Perdur',-4,26],1:['Agumbe',-6,-14],2:['Sringeri',-22,28],3:['Hirekolale',-78,5],4:['Resort',-52,8],6:['Mullayanagiri',-104,-12],7:['Baba Budangiri',-80,-18]};
+  const names={0:['Perdur',-4,26],1:['Agumbe',-6,-14],2:['Sirimane',-22,28],3:['Hirekolale',-78,5],4:['Resort',-52,8],6:['Mullayanagiri',-104,-12],7:['Jhari Falls',12,5],8:['Baba Budangiri',-80,-18]};
   groups.forEach(list=>{
    const first=list[0],open=list.find(i=>!state.done.includes(i)),target=open??first,[x,y]=project(stops[first].p);
    const g=svgEl('g',{class:'pin'+(list.includes(next)?' next':open===undefined?' done':''),tabindex:0,role:'button','aria-label':stops[target].n+', open details'},svg);
@@ -763,7 +764,7 @@ function toggleStop(j,from){
  if(!stops[j])return;const was=state.done.includes(j);
  if(!was)burst(from);
  state.done=was?state.done.filter(x=>x!==j):[...state.done,j];save();render();
- if(!was){const n=nextIndex();toast(n<0?'All 10 stops done. Welcome home!':stops[j].n+' done. Next: '+stops[n].n+'.',()=>toggleStop(j));try{if(moving()&&navigator.vibrate)navigator.vibrate(18)}catch{}}
+ if(!was){const n=nextIndex();toast(n<0?'All '+stops.length+' stops done. Welcome home!':stops[j].n+' done. Next: '+stops[n].n+'.',()=>toggleStop(j));try{if(moving()&&navigator.vibrate)navigator.vibrate(18)}catch{}}
  else $('toast').hidden=true;
  if($('stopDialog').open)fillSheet(selected);
 }
@@ -907,9 +908,9 @@ const places=[
 {name:'Biryani Katte',rating:'4.9',reviews:'2,223',label:'Near KSRTC bus stand, Chikkamagaluru, biryani',hours:'Listed closed Mon–Thu. Fri 12:30–4:40 PM, Sat–Sun 9 AM – 5 PM',warn:true,id:'ChIJkek4-3zXujsRwwveC0BSre8',address:'Barlane Road, Chikkamagaluru, India'},
 {name:'Hotel Ravindra',rating:'4.8',reviews:'48',label:'Balehonnur–Chikkamagaluru road, roadside meals',hours:'Hours not listed',id:'ChIJ24jp5WQpuzsRvk66wBySbRU',address:'6MV3+VCJ, Chikkamagaravalli, Karnataka, India'}
 ];
-const foodByStop={0:[],1:[0,1],2:[2,3],3:[4,5],4:[6],5:[6],6:[4,5],7:[4,5],8:[4,5],9:[]};
-const foodIntro=['Search for breakfast near Perdur before departure.','Two Agumbe options for the morning break.','Meal options near the temple for lunch.','These are in Chikkamagaluru town, so allow time for the drive from the lake.','A rated roadside option on the Balehonnur–Chikkamagaluru road. Confirm the distance from the resort and your meal arrangements.','Breakfast at the resort is planned. This roadside listing is an alternative if it suits the route.','Plan lunch in Chikkamagaluru town after the peak. These are not summit restaurants.','Town options for the return leg. Use the search below for closer listings.','Town options if you pass through before heading home.','Search for food near Perdur on arrival.'];
-const imageQueries=['Perdur Ananthapadmanabha temple Perdoor Udupi Karnataka','Agumbe Sunset View Point Karnataka Western Ghats','Sri Sharadamba Temple Sringeri Karnataka','Hirekolale Lake Chikkamagaluru Karnataka','SA Resort and Cottages Chikkamagaluru Karnataka 13.250376 75.670311','SA Resort and Cottages Chikkamagaluru Karnataka 13.250376 75.670311','Mullayanagiri Peak Chikkamagaluru Karnataka','Baba Budangiri Chikkamagaluru Karnataka','Perdur Udupi Karnataka','Perdur Udupi Karnataka'];
+const foodByStop={0:[],1:[0,1],2:[2,3],3:[4,5],4:[6],5:[6],6:[4,5],7:[],8:[4,5],9:[4,5],10:[]};
+const foodIntro=['Search for breakfast near Perdur before departure.','Two Agumbe options for the morning break.','Lunch in Sringeri town on the way back from the falls. There is little food at the falls.','These are in Chikkamagaluru town, so allow time for the drive from the lake.','A rated roadside option on the Balehonnur–Chikkamagaluru road. Confirm the distance from the resort and your meal arrangements.','Breakfast at the resort is planned. This roadside listing is an alternative if it suits the route.','Plan lunch in Chikkamagaluru town after the peak. These are not summit restaurants.','There is no food at the falls. Carry water and snacks for the jeep ride; lunch is after Baba Budangiri.','Town options for the return leg. Use the search below for closer listings.','Town options if you pass through before heading home.','Search for food near Perdur on arrival.'];
+const imageQueries=['Perdur Ananthapadmanabha temple Perdoor Udupi Karnataka','Agumbe Sunset View Point Karnataka Western Ghats','Sirimane Falls Kigga Sringeri Karnataka','Hirekolale Lake Chikkamagaluru Karnataka','SA Resort and Cottages Chikkamagaluru Karnataka 13.250376 75.670311','SA Resort and Cottages Chikkamagaluru Karnataka 13.250376 75.670311','Mullayanagiri Peak Chikkamagaluru Karnataka','Jhari Falls Buttermilk Falls Chikkamagaluru Karnataka','Baba Budangiri Chikkamagaluru Karnataka','Perdur Udupi Karnataka','Perdur Udupi Karnataka'];
 let selected=-1;
 const listing=p=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.address)+'&query_place_id='+encodeURIComponent(p.id);
 const route=p=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(p.name+', '+p.address)+'&destination_place_id='+encodeURIComponent(p.id)+'&travelmode=driving';
@@ -918,7 +919,7 @@ function fillSheet(i){
  $('stopDialogName').textContent=s.n;$('stopDialogKn').textContent=s.kn;
  $('stopDialogPhoto').className='ph p'+s.photo;$('stopDialogPhoto').setAttribute('aria-label','Illustration for '+s.n);
  $('stopDialogMeta').textContent=s.type+', day '+s.d+' at '+clock(s.t)+(pos&&s.p?', '+km(pos,s.p).toFixed(1)+' km straight-line':'');
- $('stopDialogNote').textContent=s.s;$('sheetHill').hidden=!(i===6||i===7);
+ $('stopDialogNote').textContent=s.s;$('sheetHill').hidden=!(i>=6&&i<=8);
  $('stopDirections').href=url(s);
  $('stopImages').href='https://www.google.com/search?tbm=isch&q='+encodeURIComponent(imageQueries[i]);$('stopImages').setAttribute('aria-label','Search Google Images for '+s.n);
  $('stopComplete').innerHTML=icon('check')+(state.done.includes(i)?'Undo completion':'Mark done');
